@@ -1,0 +1,9 @@
+[package]
+name = "lista-egui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.38.1"
+rand = "0.10.5"
+rodio = "0.23.0"
